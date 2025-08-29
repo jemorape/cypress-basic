@@ -1,0 +1,23 @@
+{
+  "name": "cypress-basic",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/jemorape/cypress-basic#readme",
+  "bugs": {
+    "url": "https://github.com/jemorape/cypress-basic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jemorape/cypress-basic.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.0.0"
+  }
+}
